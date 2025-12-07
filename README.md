@@ -35,14 +35,7 @@ The goal was to understand Relay, Lobby, synchronization, and basic multiplayer 
 ## 📦 Build (Itch.io)
 
 Download and test the game here:  
-**[Insert your Itch.io link]**
-
----
-
-## 📘 Source Code
-
-GitHub repository:  
-**[Insert your GitHub link]**
+**https://saugold.itch.io/tic-tac-toe**
 
 ---
 
