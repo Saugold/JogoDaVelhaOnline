@@ -1,0 +1,21 @@
+Key,English(en),Portuguese(pt),Spanish(es)
+MENU_TITLE,Tic-Tac-Toe,Jogo da velha,Tres en raya
+PLAY,Play,Jogar,Jugar
+OPTIONS,Options,Opções,Opciones
+GAMEMODE_TITLE,Game Mode,Modo de jogo,Modo de juego
+LOCAL,Local,Local,Local
+MULTIPLAYER,Multiplayer,Multiplayer,Multijugador
+BACK,Back,Voltar,Volver
+OPTIONS_TITLE,Options,Opções,Opciones
+MASTER,MASTER,MASTER,MAESTRO
+SFX,SFX,SFX,SFX
+MUSIC,MUSIC,MUSICA,MÚSICA
+INPUT_NAME,Enter a nickname,Digite um apelido,Introduce un apodo
+BUTTON_JOIN,Join,Entrar,Unirse
+CREATE_LOBBY,Create lobby,Criar partida,Crear sala
+PLAYERS,Players,Jogadores,Jugadores
+LOBBY_CODE,Lobby Code:,Código Lobby:,Código de Sala:
+JOIN_LOBBY_CODE,Lobby code,Código da sala,Código de sala
+ENTER_CODE,Enter the code,Digite o código,Introduce el código
+JOIN,Join,Entrar,Unirse
+RESTART_BUTTON,Restart,Reiniciar,Reiniciar

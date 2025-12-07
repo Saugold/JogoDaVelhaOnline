@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UI_Text Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: UI_Text
+  m_TableCollectionNameGuidString: 172c222541067754692cd3c1aa9c705b
+  m_Entries:
+  - m_Id: 10998088060928
+    m_Key: MENU_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998213890048
+    m_Key: PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998222278656
+    m_Key: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998222278657
+    m_Key: GAMEMODE_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472960
+    m_Key: LOCAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472961
+    m_Key: MULTIPLAYER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472962
+    m_Key: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472963
+    m_Key: OPTIONS_TITLE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472964
+    m_Key: MASTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472965
+    m_Key: SFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472966
+    m_Key: MUSIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472967
+    m_Key: INPUT_NAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472968
+    m_Key: BUTTON_JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472969
+    m_Key: CREATE_LOBBY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472970
+    m_Key: PLAYERS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472971
+    m_Key: LOBBY_CODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472972
+    m_Key: JOIN_LOBBY_CODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472973
+    m_Key: ENTER_CODE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472974
+    m_Key: JOIN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472975
+    m_Key: RESTART_BUTTON
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6209320867975168
+    m_Key: START
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8333447724650496
+    m_Key: EXIT
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 2603705265705451799
+  references:
+    version: 2
+    RefIds:
+    - rid: 2603705265705451799
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1762475527530

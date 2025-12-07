@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Text_pt-BR
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: 172c222541067754692cd3c1aa9c705b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10998088060928
+    m_Localized: Jogo da velha
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998213890048
+    m_Localized: Jogar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998222278656
+    m_Localized: "Op\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998222278657
+    m_Localized: Modo de jogo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472960
+    m_Localized: Local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472961
+    m_Localized: Online
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472962
+    m_Localized: Voltar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472963
+    m_Localized: "Op\xE7\xF5es"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472964
+    m_Localized: Mestre
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472965
+    m_Localized: SFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472966
+    m_Localized: Musica
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472967
+    m_Localized: Digite um apelido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472968
+    m_Localized: Entrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472969
+    m_Localized: Criar lobby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472970
+    m_Localized: Jogadores
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472971
+    m_Localized: "C\xF3digo da sala:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472972
+    m_Localized: "C\xF3digo do lobby:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472973
+    m_Localized: "Digite o c\xF3digo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472974
+    m_Localized: Entrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472975
+    m_Localized: Reiniciar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6209320867975168
+    m_Localized: Iniciar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8333447724650496
+    m_Localized: Sair
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UI_Text_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 172c222541067754692cd3c1aa9c705b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10998088060928
+    m_Localized: Tic-Tac-Toe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998213890048
+    m_Localized: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998222278656
+    m_Localized: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998222278657
+    m_Localized: Game Mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472960
+    m_Localized: Local
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472961
+    m_Localized: Online
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472962
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472963
+    m_Localized: Options
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472964
+    m_Localized: MASTER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472965
+    m_Localized: SFX
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472966
+    m_Localized: MUSIC
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472967
+    m_Localized: Enter a nickname
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472968
+    m_Localized: Join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472969
+    m_Localized: Create lobby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472970
+    m_Localized: Players
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472971
+    m_Localized: 'Lobby Code:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472972
+    m_Localized: Lobby code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472973
+    m_Localized: Enter the code
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472974
+    m_Localized: Join
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10998226472975
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6209320867975168
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8333447724650496
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

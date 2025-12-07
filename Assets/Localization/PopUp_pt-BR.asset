@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: PopUp_pt-BR
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: pt-BR
+  m_SharedData: {fileID: 11400000, guid: a6f83f43aa8142a498ed3f39c67e52ff, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1620136022016
+    m_Localized: Por favor digite um nome antes de entrar em um lobby.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2108499808256
+    m_Localized: "Falha ao entrar no lobby. Verifique o c\xF3digo e tente novamente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2625347112960
+    m_Localized: Um jogador saiu do lobby
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2870248329216
+    m_Localized: Lobby desfeito.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2988670308352
+    m_Localized: Lobby encerrado pelo host.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3095524397056
+    m_Localized: "Voc\xEA deixou o lobby."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3255360933888
+    m_Localized: Erro ao criar. Por favor tente novamente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3347140694016
+    m_Localized: Erro ao conectar. Por favor tente novamente.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5838867648512
+    m_Localized: Jogador {0} venceu!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5888129748992
+    m_Localized: Empate!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2131251916034048
+    m_Localized: Jogador deixou a partida.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
